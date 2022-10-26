@@ -1,1 +1,4 @@
-Welcome to the nosql2h22-zoo wiki!
+### Используемые технологии:  
+* Memcached
+* Python
+* Docker
