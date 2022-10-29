@@ -1,1 +1,1 @@
-Use case
+![](https://sun9-north.userapi.com/sun9-84/s/v1/ig2/r9RUeAXHqn44VAr2ACBqskZcQKl0QbgcQ17M62WiPQ7DKKk5ooQbUPMP7hV_dYWcchNYZVMI2m8MC0Y-ZZBZwZJg.jpg?size=2047x1099&quality=96&type=album)Use case
