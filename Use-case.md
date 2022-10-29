@@ -1,1 +1,1 @@
-![](https://wampi.ru/image/R0qRpvt) fkiyuopi
+![](https://psv4.userapi.com/c237031/u237704012/docs/d4/590ca34610bf/My_first_board_5.jpg?extra=Kp_njljZGYI7FK0Nyl0rvVOIe-0Cz3yjKN57Fc8mopFdAYZ3z_s5kqgGMiQw-cQ0wdysWi2gts0mDX-3UANRNVSyv9soHcn7bYGy7iYEdb2g1JsTZGtdwvTo3Hp75tW4L44vyoISlh9jvkl3AClaMSX-) fkiyuopi
