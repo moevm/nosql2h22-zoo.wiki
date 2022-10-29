@@ -1,1 +1,10 @@
-![](https://psv4.userapi.com/c237031/u237704012/docs/d20/7290c2e77bea/My_first_board_5.jpg?extra=53P4JJ14hON76vsl_PXH6PEO2GRFBXnDtx4CiznT-yAUw9L-ix46yHyygUKofja8rQcIZS1ckeTA7F3an-xmcqJFn_F4rQ5XDYTTyUtmYkQyuhUj-UCZOxySSRY0MJmb54IoQ2BTgtHK4f37zEr-Mxov) fkiyuopi
+## Основные сценарии
+### Посетитель
+Посетитель оказывается на главной странице, где может полистать новостную ленту и осмотреть основные разделы сайта. 
+С главной страницы он может перейти в раздел 
+* Животные, в котором располагается вся основная информация о животных зоопарка. Пользователь может найти интересующее животное с помощью поиска, отфильтровать запрос, скачать информацию обо всех животных.
+* О зоопарке, где может ознакомиться с правилами, сертификатами, историей и другой полезной информацией о зоопарке.
+* Посетителям, где может ознакомиться с расписанием, купить билет и помочь зверюшкам.
+Из любого раздела можно вернуться на главную страницу, нажав на лапку в левом верхнем углу. 
+
+![](https://psv4.userapi.com/c237031/u237704012/docs/d20/7290c2e77bea/My_first_board_5.jpg?extra=53P4JJ14hON76vsl_PXH6PEO2GRFBXnDtx4CiznT-yAUw9L-ix46yHyygUKofja8rQcIZS1ckeTA7F3an-xmcqJFn_F4rQ5XDYTTyUtmYkQyuhUj-UCZOxySSRY0MJmb54IoQ2BTgtHK4f37zEr-Mxov)
