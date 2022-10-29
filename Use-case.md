@@ -1,1 +1,1 @@
-![](https://psv4.userapi.com/c237031/u237704012/docs/d4/590ca34610bf/My_first_board_5.jpg?extra=Kp_njljZGYI7FK0Nyl0rvVOIe-0Cz3yjKN57Fc8mopFdAYZ3z_s5kqgGMiQw-cQ0wdysWi2gts0mDX-3UANRNVSyv9soHcn7bYGy7iYEdb2g1JsTZGtdwvTo3Hp75tW4L44vyoISlh9jvkl3AClaMSX-) fkiyuopi
+![](https://psv4.userapi.com/c237031/u237704012/docs/d20/7290c2e77bea/My_first_board_5.jpg?extra=53P4JJ14hON76vsl_PXH6PEO2GRFBXnDtx4CiznT-yAUw9L-ix46yHyygUKofja8rQcIZS1ckeTA7F3an-xmcqJFn_F4rQ5XDYTTyUtmYkQyuhUj-UCZOxySSRY0MJmb54IoQ2BTgtHK4f37zEr-Mxov) fkiyuopi
