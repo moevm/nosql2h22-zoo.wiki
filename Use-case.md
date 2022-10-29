@@ -1,1 +1,1 @@
-![](https://wampi.ru/image/R0qRpvt)
+![](https://wampi.ru/image/R0qRpvt) fkiyuopi
