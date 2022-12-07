@@ -13,4 +13,4 @@
 
 ## Макет пользовательского интерфейса
 
-![](https://psv4.userapi.com/c235131/u237704012/docs/d12/ca814f39a8b8/Bez_imeni-1.jpg?extra=bN90TcqQYpfgWYUIXT1_I9Kcc226CbdrF45IpinwrwvkWlXWaVkJZNyv9YN6vGl1HA0jEEbkFBYWOe3j5BWZkchdHKsyZHeXhcb2RAI-dId7ICfprMWALogEPJMgRWiPw2_ruDDCi4BIoSz61zmh4zgn)
+![](https://psv4.userapi.com/c235131/u237704012/docs/d12/ca814f39a8b8/Bez_imeni-1.jpg extra=bN90TcqQYpfgWYUIXT1_I9Kcc226CbdrF45IpinwrwvkWlXWaVkJZNyv9YN6vGl1HA0jEEbkFBYWOe3j5BWZkchdHKsyZHeXhcb2RAI-dId7ICfprMWALogEPJMgRWiPw2_ruDDCi4BIoSz61zmh4zgn)
